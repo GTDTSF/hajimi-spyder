@@ -1,0 +1,7 @@
+<RCC>
+ <qresource>
+  <file>gif/蜘蛛右爬.gif</file>
+  <file>gif/蜘蛛左爬.gif</file>
+  <file>gif/蜘蛛停顿.gif</file>
+ </qresource>
+ </RCC>
